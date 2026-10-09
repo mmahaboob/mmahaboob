@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Muhammed Mahaboob 👋
 
-<!--
-**mmahaboob/mmahaboob** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Account Assistant in Abu Dhabi, UAE, working in finance operations.
+I build small tools that automate repetitive accounting work, so less
+time goes into data entry and more into checking and analysis.
 
-Here are some ideas to get you started:
+## What I work on
+- Desktop automation tools in C# (WinForms + Selenium) for finance workflows
+- Excel-driven processes: cheque tracking, invoice drafting, bill downloads
+- Simple browser-based apps that turn Excel data into ready-to-print forms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I use
+C# · .NET · Selenium · Excel · HTML / JavaScript · Visual Studio
+
+## Currently learning
+Git and GitHub 🌱
+
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/m-mahaboob/)
