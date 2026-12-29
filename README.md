@@ -1,23 +1,31 @@
 # Hi, I'm Muhammed Mahaboob 👋
 
-Account Assistant in Abu Dhabi, UAE, working in finance operations. I build tools that automate repetitive accounting work, so less time goes into data entry and more into checking and analysis.
+**Finance Automation Builder | Accounts Assistant | Abu Dhabi, UAE**
 
-## What I work on
+I work in finance operations and build tools that automate repetitive accounting work, so less time goes into data entry and more into checking and analysis.
 
-- Desktop automation tools in C# (WinForms + Selenium) for finance workflows
-- Excel-driven processes: cheque tracking, invoice drafting, bill downloads
-- Simple browser-based apps that turn Excel data into ready-to-print forms
-- A secure, web-based document tracking system for internal finance workflows (Python / Django, private)
+## What I've built
+
+- **Yardi Finance Automation Suite** (C#, WinForms, Selenium): downloads 25+ utility bills in one run, records them in Excel, and drafts cheque receipts and petty cash invoices in Yardi
+- **Cheque PDF Extractor** (C#): turns scanned cheque PDFs into Excel data
+- **AI Cheque Reader**: web app with multi-LLM API integration that captures handwritten cheques
+- **PDC Form Generator** (HTML / JavaScript): turns Excel data into ready-to-print cheque forms
+
+## Building now
+
+**TRAKZEN** (Python / Django, private): a secure web app that started with document tracking and is growing to cover procurement, cheques and dashboards
 
 ## Tools I use
 
-C# · .NET · Selenium · Excel · HTML / JavaScript · Visual Studio
-Python · Django · PostgreSQL · Linux (Ubuntu / WSL) · Git · Claude Code
+**Automation:** C# · .NET · Selenium · Excel
+**Web:** Python · Django · PostgreSQL · HTML / JavaScript
+**AI:** LLM APIs · Claude Code
+**Other:** Git · Linux (Ubuntu / WSL) · Visual Studio
 
-## Currently learning
+## Next steps
 
-- Python and Django for web applications
-- Linux server administration and application security
-- Building with AI coding tools, step by step and test-first
+- Grow TRAKZEN into a full office automation system
+- Improve AI reading of handwritten cheques
+- Keep learning Linux server administration and application security
 
-📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/m-mahaboob/)
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/m-mahaboob)
